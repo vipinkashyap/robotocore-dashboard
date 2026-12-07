@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T15:01:19.802777+00:00",
-  "robotocore_version": "v2026.12.5",
+  "generated_at": "2026-12-07T18:09:03.083114+00:00",
+  "robotocore_version": "v2026.12.7",
   "summary": {
-    "total_services": 159,
+    "total_services": 160,
     "native_services": 0,
     "moto_services": 0,
-    "total_ops": 10357,
-    "implemented_ops": 9903,
-    "coverage_pct": 95.6
+    "total_ops": 10391,
+    "implemented_ops": 9939,
+    "coverage_pct": 95.7
   },
   "services": [
     {
@@ -17672,8 +17672,8 @@
       "category": "Analytics",
       "description": "",
       "total_ops": 23,
-      "implemented_ops": 9,
-      "coverage_pct": 39.1,
+      "implemented_ops": 11,
+      "coverage_pct": 47.8,
       "operations": [
         {
           "name": "CancelJobRun",
@@ -17733,7 +17733,7 @@
         },
         {
           "name": "ListJobRuns",
-          "implemented": false
+          "implemented": true
         },
         {
           "name": "ListJobTemplates",
@@ -17753,7 +17753,7 @@
         },
         {
           "name": "ListVirtualClusters",
-          "implemented": false
+          "implemented": true
         },
         {
           "name": "StartJobRun",
@@ -29435,6 +29435,153 @@
       ]
     },
     {
+      "name": "panorama",
+      "provider": "absent",
+      "category": "Media",
+      "description": "",
+      "total_ops": 34,
+      "implemented_ops": 32,
+      "coverage_pct": 94.1,
+      "operations": [
+        {
+          "name": "CreateApplicationInstance",
+          "implemented": true
+        },
+        {
+          "name": "CreateJobForDevices",
+          "implemented": true
+        },
+        {
+          "name": "CreateNodeFromTemplateJob",
+          "implemented": true
+        },
+        {
+          "name": "CreatePackage",
+          "implemented": true
+        },
+        {
+          "name": "CreatePackageImportJob",
+          "implemented": true
+        },
+        {
+          "name": "DeleteDevice",
+          "implemented": false
+        },
+        {
+          "name": "DeletePackage",
+          "implemented": true
+        },
+        {
+          "name": "DeregisterPackageVersion",
+          "implemented": true
+        },
+        {
+          "name": "DescribeApplicationInstance",
+          "implemented": true
+        },
+        {
+          "name": "DescribeApplicationInstanceDetails",
+          "implemented": true
+        },
+        {
+          "name": "DescribeDevice",
+          "implemented": true
+        },
+        {
+          "name": "DescribeDeviceJob",
+          "implemented": true
+        },
+        {
+          "name": "DescribeNode",
+          "implemented": true
+        },
+        {
+          "name": "DescribeNodeFromTemplateJob",
+          "implemented": true
+        },
+        {
+          "name": "DescribePackage",
+          "implemented": true
+        },
+        {
+          "name": "DescribePackageImportJob",
+          "implemented": true
+        },
+        {
+          "name": "DescribePackageVersion",
+          "implemented": true
+        },
+        {
+          "name": "ListApplicationInstanceDependencies",
+          "implemented": true
+        },
+        {
+          "name": "ListApplicationInstanceNodeInstances",
+          "implemented": true
+        },
+        {
+          "name": "ListApplicationInstances",
+          "implemented": true
+        },
+        {
+          "name": "ListDevices",
+          "implemented": true
+        },
+        {
+          "name": "ListDevicesJobs",
+          "implemented": true
+        },
+        {
+          "name": "ListNodeFromTemplateJobs",
+          "implemented": true
+        },
+        {
+          "name": "ListNodes",
+          "implemented": true
+        },
+        {
+          "name": "ListPackageImportJobs",
+          "implemented": true
+        },
+        {
+          "name": "ListPackages",
+          "implemented": true
+        },
+        {
+          "name": "ListTagsForResource",
+          "implemented": true
+        },
+        {
+          "name": "ProvisionDevice",
+          "implemented": true
+        },
+        {
+          "name": "RegisterPackageVersion",
+          "implemented": true
+        },
+        {
+          "name": "RemoveApplicationInstance",
+          "implemented": true
+        },
+        {
+          "name": "SignalApplicationInstanceNodeInstances",
+          "implemented": true
+        },
+        {
+          "name": "TagResource",
+          "implemented": true
+        },
+        {
+          "name": "UntagResource",
+          "implemented": true
+        },
+        {
+          "name": "UpdateDeviceMetadata",
+          "implemented": false
+        }
+      ]
+    },
+    {
       "name": "personalize",
       "provider": "absent",
       "category": "AI/ML",
@@ -34630,8 +34777,8 @@
       "category": "Storage",
       "description": "",
       "total_ops": 96,
-      "implemented_ops": 84,
-      "coverage_pct": 87.5,
+      "implemented_ops": 85,
+      "coverage_pct": 88.5,
       "operations": [
         {
           "name": "AssociateAccessGrantsIdentityCenter",
@@ -34967,7 +35114,7 @@
         },
         {
           "name": "PutBucketVersioning",
-          "implemented": false
+          "implemented": true
         },
         {
           "name": "PutJobTagging",
@@ -41091,8 +41238,8 @@
       "category": "Other",
       "description": "",
       "total_ops": 19,
-      "implemented_ops": 12,
-      "coverage_pct": 63.2,
+      "implemented_ops": 13,
+      "coverage_pct": 68.4,
       "operations": [
         {
           "name": "CreateDbCluster",
@@ -41160,7 +41307,7 @@
         },
         {
           "name": "UntagResource",
-          "implemented": false
+          "implemented": true
         },
         {
           "name": "UpdateDbCluster",
